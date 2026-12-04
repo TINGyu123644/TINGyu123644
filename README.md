@@ -8,9 +8,9 @@
 
 ### 在高星 AI / Agent 开源项目里，把 bug 修到上游
 
-![Merged PRs](https://img.shields.io/badge/Merged_PRs-33-2ea44f?style=for-the-badge)
-![Stars Reached](https://img.shields.io/badge/Upstream_Stars_Reached-1344.3k-181717?style=for-the-badge)
-![Lines](https://img.shields.io/badge/Net_CHURN-+3529__-182-008080?style=for-the-badge)
+![Merged PRs](https://img.shields.io/badge/Merged_PRs-35-2ea44f?style=for-the-badge)
+![Stars Reached](https://img.shields.io/badge/Upstream_Stars_Reached-1433.2k-181717?style=for-the-badge)
+![Lines](https://img.shields.io/badge/Net_CHURN-+3549__-211-008080?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 <br/>
@@ -35,7 +35,7 @@
 
 | # | 仓库 | PR | ⭐ Stars | 增 / 删 | 文件 | 含金量 |
 |---|---|---|---|---|---|---|
-| 1 | [**avelino/awesome-go**](https://github.com/avelino/awesome-go) | [#6904](https://github.com/avelino/awesome-go/pull/6904) — Remove 4 dead enetx links (organization no longer exists) | ![197.5k](https://img.shields.io/badge/⭐-197.5k-181717) | ![+0](https://img.shields.io/badge/+0-brightgreen) / ![-4](https://img.shields.io/badge/-4-lightgrey) | 1 | 📌 merged |
+| 1 | [**avelino/awesome-go**](https://github.com/avelino/awesome-go) | [#6904](https://github.com/avelino/awesome-go/pull/6904) — Remove 4 dead enetx links (organization no longer exists) | ![197.6k](https://img.shields.io/badge/⭐-197.6k-181717) | ![+0](https://img.shields.io/badge/+0-brightgreen) / ![-4](https://img.shields.io/badge/-4-lightgrey) | 1 | 📌 merged |
 | 2 | [**ohmyzsh/ohmyzsh**](https://github.com/ohmyzsh/ohmyzsh) | [#14257](https://github.com/ohmyzsh/ohmyzsh/pull/14257) — docs(dotenv): fix dead 1Password Environments doc link | ![191.1k](https://img.shields.io/badge/⭐-191.1k-181717) | ![+1](https://img.shields.io/badge/+1-brightgreen) / ![-1](https://img.shields.io/badge/-1-lightgrey) | 1 | 📌 merged |
 | 3 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#46041](https://github.com/langgenius/dify/pull/46041) — test(api): add unit tests for libs.collection_utils | ![162.4k](https://img.shields.io/badge/⭐-162.4k-181717) | ![+91](https://img.shields.io/badge/+91-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 1 | 📌 merged |
 | 4 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#46026](https://github.com/langgenius/dify/pull/46026) — test(api): pin PluginCredentialType API contract values | ![162.4k](https://img.shields.io/badge/⭐-162.4k-181717) | ![+89](https://img.shields.io/badge/+89-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 1 | 📌 merged |
@@ -54,20 +54,22 @@
 | 17 | [**opencv/opencv**](https://github.com/opencv/opencv) | [#30956](https://github.com/opencv/opencv/pull/30956) — docs(py_setup): remove dead Enthought downloads link | ![91.8k](https://img.shields.io/badge/⭐-91.8k-181717) | ![+1](https://img.shields.io/badge/+1-brightgreen) / ![-1](https://img.shields.io/badge/-1-lightgrey) | 1 | 📌 merged |
 | 18 | [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | [#6361](https://github.com/bytedance/deer-flow/pull/6361) — fix(tests): skip MAX_PATH-exceeding blocking-io anchors o... | ![86.1k](https://img.shields.io/badge/⭐-86.1k-181717) | ![+31](https://img.shields.io/badge/+31-brightgreen) / ![-3](https://img.shields.io/badge/-3-lightgrey) | 3 | 🪟 跨平台兼容 |
 | 19 | [**remotion-dev/remotion**](https://github.com/remotion-dev/remotion) | [#13755](https://github.com/remotion-dev/remotion/pull/13755) — `@remotion/animation-utils`: Fix `interpolateStyles()` re... | ![77.6k](https://img.shields.io/badge/⭐-77.6k-181717) | ![+3](https://img.shields.io/badge/+3-brightgreen) / ![-3](https://img.shields.io/badge/-3-lightgrey) | 1 | 📌 merged |
-| 20 | [**agno-agi/agno**](https://github.com/agno-agi/agno) | [#10599](https://github.com/agno-agi/agno/pull/10599) — fix: workflow preserve falsy step content (0, False, []) ... | ![43.4k](https://img.shields.io/badge/⭐-43.4k-181717) | ![+70](https://img.shields.io/badge/+70-brightgreen) / ![-2](https://img.shields.io/badge/-2-lightgrey) | 2 | 📌 merged |
-| 21 | [**volcengine/OpenViking**](https://github.com/volcengine/OpenViking) | [#6387](https://github.com/volcengine/OpenViking/pull/6387) — fix(compile): keep the compile workspace root absolute (#... | ![43.2k](https://img.shields.io/badge/⭐-43.2k-181717) | ![+39](https://img.shields.io/badge/+39-brightgreen) / ![-2](https://img.shields.io/badge/-2-lightgrey) | 2 | 🐛 真实 Bug |
-| 22 | [**apache/dubbo**](https://github.com/apache/dubbo) | [#16596](https://github.com/apache/dubbo/pull/16596) — docs: fix duplicated word in Javadoc comments | ![41.6k](https://img.shields.io/badge/⭐-41.6k-181717) | ![+5](https://img.shields.io/badge/+5-brightgreen) / ![-5](https://img.shields.io/badge/-5-lightgrey) | 2 | 📌 merged |
-| 23 | [**gofiber/fiber**](https://github.com/gofiber/fiber) | [#4903](https://github.com/gofiber/fiber/pull/4903) — 📒 docs: remove dead CSRF recipe link | ![40.4k](https://img.shields.io/badge/⭐-40.4k-181717) | ![+0](https://img.shields.io/badge/+0-brightgreen) / ![-1](https://img.shields.io/badge/-1-lightgrey) | 1 | 📌 merged |
-| 24 | [**agentscope-ai/agentscope**](https://github.com/agentscope-ai/agentscope) | [#4181](https://github.com/agentscope-ai/agentscope/pull/4181) — fix(security): enforce stdio MCP allowlist on from-librar... | ![37.2k](https://img.shields.io/badge/⭐-37.2k-181717) | ![+85](https://img.shields.io/badge/+85-brightgreen) / ![-23](https://img.shields.io/badge/-23-lightgrey) | 3 | 📌 merged |
-| 25 | [**FiloSottile/age**](https://github.com/FiloSottile/age) | [#770](https://github.com/FiloSottile/age/pull/770) — Refuse to write age headers with more than 1024 recipient... | ![24.7k](https://img.shields.io/badge/⭐-24.7k-181717) | ![+56](https://img.shields.io/badge/+56-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 3 | 📌 merged |
-| 26 | [**MagicMirrorOrg/MagicMirror**](https://github.com/MagicMirrorOrg/MagicMirror) | [#4353](https://github.com/MagicMirrorOrg/MagicMirror/pull/4353) — fix(socketclient): respect basePath when importing Socket... | ![24.3k](https://img.shields.io/badge/⭐-24.3k-181717) | ![+93](https://img.shields.io/badge/+93-brightgreen) / ![-2](https://img.shields.io/badge/-2-lightgrey) | 3 | 📌 merged |
-| 27 | [**e2b-dev/E2B**](https://github.com/e2b-dev/E2B) | [#2031](https://github.com/e2b-dev/E2B/pull/2031) — fix(sdk): use camelCase keys installCmd/runCmd for GitHub... | ![15.1k](https://img.shields.io/badge/⭐-15.1k-181717) | ![+60](https://img.shields.io/badge/+60-brightgreen) / ![-2](https://img.shields.io/badge/-2-lightgrey) | 3 | 📌 merged |
-| 28 | [**MervinPraison/PraisonAI**](https://github.com/MervinPraison/PraisonAI) | [#6942](https://github.com/MervinPraison/PraisonAI/pull/6942) — fix(bot): deliver scheduled job results with documented t... | ![9.9k](https://img.shields.io/badge/⭐-9.9k-181717) | ![+504](https://img.shields.io/badge/+504-brightgreen) / ![-18](https://img.shields.io/badge/-18-lightgrey) | 6 | 📌 merged |
-| 29 | [**Tencent/teamai-cli**](https://github.com/Tencent/teamai-cli) | [#2167](https://github.com/Tencent/teamai-cli/pull/2167) — fix(gitlab): accept ported MR URL under a bare host overr... | ![6.0k](https://img.shields.io/badge/⭐-6.0k-181717) | ![+36](https://img.shields.io/badge/+36-brightgreen) / ![-1](https://img.shields.io/badge/-1-lightgrey) | 2 | 📌 merged |
-| 30 | [**Tencent/teamai-cli**](https://github.com/Tencent/teamai-cli) | [#2095](https://github.com/Tencent/teamai-cli/pull/2095) — fix(ci): encode branch names in TGit compare query | ![6.0k](https://img.shields.io/badge/⭐-6.0k-181717) | ![+51](https://img.shields.io/badge/+51-brightgreen) / ![-1](https://img.shields.io/badge/-1-lightgrey) | 2 | 📌 merged |
-| 31 | [**Tencent/teamai-cli**](https://github.com/Tencent/teamai-cli) | [#2074](https://github.com/Tencent/teamai-cli/pull/2074) — fix(import): route GitCode PR URLs to its provider, match... | ![6.0k](https://img.shields.io/badge/⭐-6.0k-181717) | ![+124](https://img.shields.io/badge/+124-brightgreen) / ![-4](https://img.shields.io/badge/-4-lightgrey) | 2 | 📌 merged |
-| 32 | [**Tencent/teamai-cli**](https://github.com/Tencent/teamai-cli) | [#2068](https://github.com/Tencent/teamai-cli/pull/2068) — fix(knowledge): lock the shared worktree against concurre... | ![6.0k](https://img.shields.io/badge/⭐-6.0k-181717) | ![+190](https://img.shields.io/badge/+190-brightgreen) / ![-42](https://img.shields.io/badge/-42-lightgrey) | 4 | 📌 merged |
-| 33 | [**Tencent/teamai-cli**](https://github.com/Tencent/teamai-cli) | [#2044](https://github.com/Tencent/teamai-cli/pull/2044) — fix(namespaces): match a declared namespace to its direct... | ![6.0k](https://img.shields.io/badge/⭐-6.0k-181717) | ![+934](https://img.shields.io/badge/+934-brightgreen) / ![-54](https://img.shields.io/badge/-54-lightgrey) | 15 | 📌 merged |
+| 20 | [**apache/echarts**](https://github.com/apache/echarts) | [#21853](https://github.com/apache/echarts/pull/21853) — 🐛 fix: correct misspellings in source code comments | ![67.9k](https://img.shields.io/badge/⭐-67.9k-181717) | ![+9](https://img.shields.io/badge/+9-brightgreen) / ![-9](https://img.shields.io/badge/-9-lightgrey) | 8 | 📌 merged |
+| 21 | [**agno-agi/agno**](https://github.com/agno-agi/agno) | [#10599](https://github.com/agno-agi/agno/pull/10599) — fix: workflow preserve falsy step content (0, False, []) ... | ![43.4k](https://img.shields.io/badge/⭐-43.4k-181717) | ![+70](https://img.shields.io/badge/+70-brightgreen) / ![-2](https://img.shields.io/badge/-2-lightgrey) | 2 | 📌 merged |
+| 22 | [**volcengine/OpenViking**](https://github.com/volcengine/OpenViking) | [#6387](https://github.com/volcengine/OpenViking/pull/6387) — fix(compile): keep the compile workspace root absolute (#... | ![43.2k](https://img.shields.io/badge/⭐-43.2k-181717) | ![+39](https://img.shields.io/badge/+39-brightgreen) / ![-2](https://img.shields.io/badge/-2-lightgrey) | 2 | 🐛 真实 Bug |
+| 23 | [**apache/dubbo**](https://github.com/apache/dubbo) | [#16596](https://github.com/apache/dubbo/pull/16596) — docs: fix duplicated word in Javadoc comments | ![41.6k](https://img.shields.io/badge/⭐-41.6k-181717) | ![+5](https://img.shields.io/badge/+5-brightgreen) / ![-5](https://img.shields.io/badge/-5-lightgrey) | 2 | 📌 merged |
+| 24 | [**gofiber/fiber**](https://github.com/gofiber/fiber) | [#4903](https://github.com/gofiber/fiber/pull/4903) — 📒 docs: remove dead CSRF recipe link | ![40.4k](https://img.shields.io/badge/⭐-40.4k-181717) | ![+0](https://img.shields.io/badge/+0-brightgreen) / ![-1](https://img.shields.io/badge/-1-lightgrey) | 1 | 📌 merged |
+| 25 | [**agentscope-ai/agentscope**](https://github.com/agentscope-ai/agentscope) | [#4181](https://github.com/agentscope-ai/agentscope/pull/4181) — fix(security): enforce stdio MCP allowlist on from-librar... | ![37.2k](https://img.shields.io/badge/⭐-37.2k-181717) | ![+85](https://img.shields.io/badge/+85-brightgreen) / ![-23](https://img.shields.io/badge/-23-lightgrey) | 3 | 📌 merged |
+| 26 | [**FiloSottile/age**](https://github.com/FiloSottile/age) | [#770](https://github.com/FiloSottile/age/pull/770) — Refuse to write age headers with more than 1024 recipient... | ![24.7k](https://img.shields.io/badge/⭐-24.7k-181717) | ![+56](https://img.shields.io/badge/+56-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 3 | 📌 merged |
+| 27 | [**MagicMirrorOrg/MagicMirror**](https://github.com/MagicMirrorOrg/MagicMirror) | [#4353](https://github.com/MagicMirrorOrg/MagicMirror/pull/4353) — fix(socketclient): respect basePath when importing Socket... | ![24.3k](https://img.shields.io/badge/⭐-24.3k-181717) | ![+93](https://img.shields.io/badge/+93-brightgreen) / ![-2](https://img.shields.io/badge/-2-lightgrey) | 3 | 📌 merged |
+| 28 | [**Renhuai123/ziwei-doushu**](https://github.com/Renhuai123/ziwei-doushu) | [#108](https://github.com/Renhuai123/ziwei-doushu/pull/108) — test(regression): unblock patterns-sihua-bonus on Windows... | ![20.8k](https://img.shields.io/badge/⭐-20.8k-181717) | ![+11](https://img.shields.io/badge/+11-brightgreen) / ![-20](https://img.shields.io/badge/-20-lightgrey) | 1 | 📌 merged |
+| 29 | [**e2b-dev/E2B**](https://github.com/e2b-dev/E2B) | [#2031](https://github.com/e2b-dev/E2B/pull/2031) — fix(sdk): use camelCase keys installCmd/runCmd for GitHub... | ![15.1k](https://img.shields.io/badge/⭐-15.1k-181717) | ![+60](https://img.shields.io/badge/+60-brightgreen) / ![-2](https://img.shields.io/badge/-2-lightgrey) | 3 | 📌 merged |
+| 30 | [**MervinPraison/PraisonAI**](https://github.com/MervinPraison/PraisonAI) | [#6942](https://github.com/MervinPraison/PraisonAI/pull/6942) — fix(bot): deliver scheduled job results with documented t... | ![9.9k](https://img.shields.io/badge/⭐-9.9k-181717) | ![+504](https://img.shields.io/badge/+504-brightgreen) / ![-18](https://img.shields.io/badge/-18-lightgrey) | 6 | 📌 merged |
+| 31 | [**Tencent/teamai-cli**](https://github.com/Tencent/teamai-cli) | [#2167](https://github.com/Tencent/teamai-cli/pull/2167) — fix(gitlab): accept ported MR URL under a bare host overr... | ![6.0k](https://img.shields.io/badge/⭐-6.0k-181717) | ![+36](https://img.shields.io/badge/+36-brightgreen) / ![-1](https://img.shields.io/badge/-1-lightgrey) | 2 | 📌 merged |
+| 32 | [**Tencent/teamai-cli**](https://github.com/Tencent/teamai-cli) | [#2095](https://github.com/Tencent/teamai-cli/pull/2095) — fix(ci): encode branch names in TGit compare query | ![6.0k](https://img.shields.io/badge/⭐-6.0k-181717) | ![+51](https://img.shields.io/badge/+51-brightgreen) / ![-1](https://img.shields.io/badge/-1-lightgrey) | 2 | 📌 merged |
+| 33 | [**Tencent/teamai-cli**](https://github.com/Tencent/teamai-cli) | [#2074](https://github.com/Tencent/teamai-cli/pull/2074) — fix(import): route GitCode PR URLs to its provider, match... | ![6.0k](https://img.shields.io/badge/⭐-6.0k-181717) | ![+124](https://img.shields.io/badge/+124-brightgreen) / ![-4](https://img.shields.io/badge/-4-lightgrey) | 2 | 📌 merged |
+| 34 | [**Tencent/teamai-cli**](https://github.com/Tencent/teamai-cli) | [#2068](https://github.com/Tencent/teamai-cli/pull/2068) — fix(knowledge): lock the shared worktree against concurre... | ![6.0k](https://img.shields.io/badge/⭐-6.0k-181717) | ![+190](https://img.shields.io/badge/+190-brightgreen) / ![-42](https://img.shields.io/badge/-42-lightgrey) | 4 | 📌 merged |
+| 35 | [**Tencent/teamai-cli**](https://github.com/Tencent/teamai-cli) | [#2044](https://github.com/Tencent/teamai-cli/pull/2044) — fix(namespaces): match a declared namespace to its direct... | ![6.0k](https://img.shields.io/badge/⭐-6.0k-181717) | ![+934](https://img.shields.io/badge/+934-brightgreen) / ![-54](https://img.shields.io/badge/-54-lightgrey) | 15 | 📌 merged |
 
 ### 📖 每条 PR 在修什么
 
@@ -211,6 +213,12 @@
 
 ---
 
+#### 📌 [#21853](https://github.com/apache/echarts/pull/21853) · [apache/echarts](https://github.com/apache/echarts) — 🐛 fix: correct misspellings in source code comment
+**合并者 maintainer · 2026-12-04 · +9 / −9 · 8 files**
+
+
+---
+
 #### 📌 [#10599](https://github.com/agno-agi/agno/pull/10599) · [agno-agi/agno](https://github.com/agno-agi/agno) — fix: workflow preserve falsy step content (0, Fals
 **合并者 maintainer · 2026-11-20 · +70 / −2 · 2 files**
 
@@ -252,6 +260,12 @@
 
 #### 📌 [#4353](https://github.com/MagicMirrorOrg/MagicMirror/pull/4353) · [MagicMirrorOrg/MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) — fix(socketclient): respect basePath when importing
 **合并者 maintainer · 2026-11-28 · +93 / −2 · 3 files**
+
+
+---
+
+#### 📌 [#108](https://github.com/Renhuai123/ziwei-doushu/pull/108) · [Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) — test(regression): unblock patterns-sihua-bonus on 
+**合并者 maintainer · 2026-12-04 · +11 / −20 · 1 files**
 
 
 ---
