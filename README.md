@@ -9,7 +9,7 @@
 ### 在高星 AI / Agent 开源项目里，把 bug 修到上游
 
 ![Merged PRs](https://img.shields.io/badge/Merged_PRs-35-2ea44f?style=for-the-badge)
-![Stars Reached](https://img.shields.io/badge/Upstream_Stars_Reached-1433.2k-181717?style=for-the-badge)
+![Stars Reached](https://img.shields.io/badge/Upstream_Stars_Reached-1433.3k-181717?style=for-the-badge)
 ![Lines](https://img.shields.io/badge/Net_CHURN-+3549__-211-008080?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
@@ -53,7 +53,7 @@
 | 16 | [**OpenHands/OpenHands**](https://github.com/OpenHands/OpenHands) | [#18922](https://github.com/OpenHands/OpenHands/pull/18922) — docs(helm): fix stale session-api-key.txt path in NOTES (... | ![94.9k](https://img.shields.io/badge/⭐-94.9k-181717) | ![+1](https://img.shields.io/badge/+1-brightgreen) / ![-1](https://img.shields.io/badge/-1-lightgrey) | 1 | 📌 merged |
 | 17 | [**opencv/opencv**](https://github.com/opencv/opencv) | [#30956](https://github.com/opencv/opencv/pull/30956) — docs(py_setup): remove dead Enthought downloads link | ![91.8k](https://img.shields.io/badge/⭐-91.8k-181717) | ![+1](https://img.shields.io/badge/+1-brightgreen) / ![-1](https://img.shields.io/badge/-1-lightgrey) | 1 | 📌 merged |
 | 18 | [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | [#6361](https://github.com/bytedance/deer-flow/pull/6361) — fix(tests): skip MAX_PATH-exceeding blocking-io anchors o... | ![86.1k](https://img.shields.io/badge/⭐-86.1k-181717) | ![+31](https://img.shields.io/badge/+31-brightgreen) / ![-3](https://img.shields.io/badge/-3-lightgrey) | 3 | 🪟 跨平台兼容 |
-| 19 | [**remotion-dev/remotion**](https://github.com/remotion-dev/remotion) | [#13755](https://github.com/remotion-dev/remotion/pull/13755) — `@remotion/animation-utils`: Fix `interpolateStyles()` re... | ![77.6k](https://img.shields.io/badge/⭐-77.6k-181717) | ![+3](https://img.shields.io/badge/+3-brightgreen) / ![-3](https://img.shields.io/badge/-3-lightgrey) | 1 | 📌 merged |
+| 19 | [**remotion-dev/remotion**](https://github.com/remotion-dev/remotion) | [#13755](https://github.com/remotion-dev/remotion/pull/13755) — `@remotion/animation-utils`: Fix `interpolateStyles()` re... | ![77.7k](https://img.shields.io/badge/⭐-77.7k-181717) | ![+3](https://img.shields.io/badge/+3-brightgreen) / ![-3](https://img.shields.io/badge/-3-lightgrey) | 1 | 📌 merged |
 | 20 | [**apache/echarts**](https://github.com/apache/echarts) | [#21853](https://github.com/apache/echarts/pull/21853) — 🐛 fix: correct misspellings in source code comments | ![67.9k](https://img.shields.io/badge/⭐-67.9k-181717) | ![+9](https://img.shields.io/badge/+9-brightgreen) / ![-9](https://img.shields.io/badge/-9-lightgrey) | 8 | 📌 merged |
 | 21 | [**agno-agi/agno**](https://github.com/agno-agi/agno) | [#10599](https://github.com/agno-agi/agno/pull/10599) — fix: workflow preserve falsy step content (0, False, []) ... | ![43.4k](https://img.shields.io/badge/⭐-43.4k-181717) | ![+70](https://img.shields.io/badge/+70-brightgreen) / ![-2](https://img.shields.io/badge/-2-lightgrey) | 2 | 📌 merged |
 | 22 | [**volcengine/OpenViking**](https://github.com/volcengine/OpenViking) | [#6387](https://github.com/volcengine/OpenViking/pull/6387) — fix(compile): keep the compile workspace root absolute (#... | ![43.2k](https://img.shields.io/badge/⭐-43.2k-181717) | ![+39](https://img.shields.io/badge/+39-brightgreen) / ![-2](https://img.shields.io/badge/-2-lightgrey) | 2 | 🐛 真实 Bug |
