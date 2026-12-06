@@ -1,24 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1126" viewBox="0 0 880 1126" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
-<rect width="880" height="1126" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1172" viewBox="0 0 880 1172" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="880" height="1172" fill="#ffffff"/>
 <rect x="24" y="16" width="260" height="56" rx="6" fill="#2d333b"/>
 <text x="38" y="49" fill="#ffffff" font-size="13" font-weight="700" letter-spacing="0.5">MERGED PRS</text>
 <rect x="214" y="16" width="70" height="56" rx="6" fill="#8250df"/>
-<text x="249" y="51" fill="#ffffff" font-size="19" font-weight="800" text-anchor="middle">39</text>
+<text x="249" y="51" fill="#ffffff" font-size="19" font-weight="800" text-anchor="middle">40</text>
 <rect x="300" y="16" width="260" height="56" rx="6" fill="#2d333b"/>
 <text x="314" y="49" fill="#ffffff" font-size="13" font-weight="700" letter-spacing="0.5">PROJECTS</text>
 <rect x="490" y="16" width="70" height="56" rx="6" fill="#0969da"/>
-<text x="525" y="51" fill="#ffffff" font-size="19" font-weight="800" text-anchor="middle">21</text>
+<text x="525" y="51" fill="#ffffff" font-size="19" font-weight="800" text-anchor="middle">22</text>
 <rect x="576" y="16" width="260" height="56" rx="6" fill="#2d333b"/>
 <text x="590" y="49" fill="#ffffff" font-size="13" font-weight="700" letter-spacing="0.5">UPSTREAM ★</text>
 <rect x="766" y="16" width="70" height="56" rx="6" fill="#bc4c00"/>
-<text x="801" y="51" fill="#ffffff" font-size="19" font-weight="800" text-anchor="middle">1445.4k</text>
+<text x="801" y="51" fill="#ffffff" font-size="19" font-weight="800" text-anchor="middle">1477.7k</text>
 <rect x="24" y="86" width="832" height="44" fill="#ffffff" stroke="#d0d7de"/>
 <text x="48" y="114" fill="#24292f" font-size="16" font-weight="700">Project</text>
 <text x="573" y="114" fill="#24292f" font-size="16" font-weight="700" text-anchor="middle">★ Stars</text>
 <text x="756" y="114" fill="#24292f" font-size="16" font-weight="700" text-anchor="middle">Merged</text>
 <rect x="24" y="130" width="832" height="46" fill="#ffffff" stroke="#d0d7de"/>
 <text x="48" y="159" fill="#0969da" font-size="15" font-weight="500">avelino/awesome-go</text>
-<text x="573" y="159" fill="#24292f" font-size="15" text-anchor="middle">197.8k</text>
+<text x="573" y="159" fill="#24292f" font-size="15" text-anchor="middle">197.9k</text>
 <text x="756" y="159" fill="#24292f" font-size="15" text-anchor="middle">1</text>
 <rect x="24" y="176" width="832" height="46" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="48" y="205" fill="#0969da" font-size="15" font-weight="500">ohmyzsh/ohmyzsh</text>
@@ -46,7 +46,7 @@
 <text x="756" y="435" fill="#24292f" font-size="15" text-anchor="middle">1</text>
 <rect x="24" y="452" width="832" height="46" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="48" y="481" fill="#0969da" font-size="15" font-weight="500">remotion-dev/remotion</text>
-<text x="573" y="481" fill="#24292f" font-size="15" text-anchor="middle">77.9k</text>
+<text x="573" y="481" fill="#24292f" font-size="15" text-anchor="middle">78.0k</text>
 <text x="756" y="481" fill="#24292f" font-size="15" text-anchor="middle">1</text>
 <rect x="24" y="498" width="832" height="46" fill="#ffffff" stroke="#d0d7de"/>
 <text x="48" y="527" fill="#0969da" font-size="15" font-weight="500">apache/echarts</text>
@@ -73,32 +73,36 @@
 <text x="573" y="757" fill="#24292f" font-size="15" text-anchor="middle">37.2k</text>
 <text x="756" y="757" fill="#24292f" font-size="15" text-anchor="middle">1</text>
 <rect x="24" y="774" width="832" height="46" fill="#ffffff" stroke="#d0d7de"/>
-<text x="48" y="803" fill="#0969da" font-size="15" font-weight="500">FiloSottile/age</text>
-<text x="573" y="803" fill="#24292f" font-size="15" text-anchor="middle">24.8k</text>
+<text x="48" y="803" fill="#0969da" font-size="15" font-weight="500">jackwener/OpenCLI</text>
+<text x="573" y="803" fill="#24292f" font-size="15" text-anchor="middle">31.9k</text>
 <text x="756" y="803" fill="#24292f" font-size="15" text-anchor="middle">1</text>
 <rect x="24" y="820" width="832" height="46" fill="#f6f8fa" stroke="#d0d7de"/>
-<text x="48" y="849" fill="#0969da" font-size="15" font-weight="500">MagicMirrorOrg/MagicMirror</text>
-<text x="573" y="849" fill="#24292f" font-size="15" text-anchor="middle">24.3k</text>
+<text x="48" y="849" fill="#0969da" font-size="15" font-weight="500">FiloSottile/age</text>
+<text x="573" y="849" fill="#24292f" font-size="15" text-anchor="middle">24.8k</text>
 <text x="756" y="849" fill="#24292f" font-size="15" text-anchor="middle">1</text>
 <rect x="24" y="866" width="832" height="46" fill="#ffffff" stroke="#d0d7de"/>
-<text x="48" y="895" fill="#0969da" font-size="15" font-weight="500">Renhuai123/ziwei-doushu</text>
-<text x="573" y="895" fill="#24292f" font-size="15" text-anchor="middle">20.9k</text>
+<text x="48" y="895" fill="#0969da" font-size="15" font-weight="500">MagicMirrorOrg/MagicMirror</text>
+<text x="573" y="895" fill="#24292f" font-size="15" text-anchor="middle">24.3k</text>
 <text x="756" y="895" fill="#24292f" font-size="15" text-anchor="middle">1</text>
 <rect x="24" y="912" width="832" height="46" fill="#f6f8fa" stroke="#d0d7de"/>
-<text x="48" y="941" fill="#0969da" font-size="15" font-weight="500">e2b-dev/E2B</text>
-<text x="573" y="941" fill="#24292f" font-size="15" text-anchor="middle">15.1k</text>
+<text x="48" y="941" fill="#0969da" font-size="15" font-weight="500">Renhuai123/ziwei-doushu</text>
+<text x="573" y="941" fill="#24292f" font-size="15" text-anchor="middle">20.9k</text>
 <text x="756" y="941" fill="#24292f" font-size="15" text-anchor="middle">1</text>
 <rect x="24" y="958" width="832" height="46" fill="#ffffff" stroke="#d0d7de"/>
-<text x="48" y="987" fill="#0969da" font-size="15" font-weight="500">elie222/rakazo</text>
-<text x="573" y="987" fill="#24292f" font-size="15" text-anchor="middle">11.2k</text>
+<text x="48" y="987" fill="#0969da" font-size="15" font-weight="500">e2b-dev/E2B</text>
+<text x="573" y="987" fill="#24292f" font-size="15" text-anchor="middle">15.1k</text>
 <text x="756" y="987" fill="#24292f" font-size="15" text-anchor="middle">1</text>
 <rect x="24" y="1004" width="832" height="46" fill="#f6f8fa" stroke="#d0d7de"/>
-<text x="48" y="1033" fill="#0969da" font-size="15" font-weight="500">MervinPraison/PraisonAI</text>
-<text x="573" y="1033" fill="#24292f" font-size="15" text-anchor="middle">9.9k</text>
+<text x="48" y="1033" fill="#0969da" font-size="15" font-weight="500">elie222/rakazo</text>
+<text x="573" y="1033" fill="#24292f" font-size="15" text-anchor="middle">11.2k</text>
 <text x="756" y="1033" fill="#24292f" font-size="15" text-anchor="middle">1</text>
 <rect x="24" y="1050" width="832" height="46" fill="#ffffff" stroke="#d0d7de"/>
-<text x="48" y="1079" fill="#0969da" font-size="15" font-weight="500">Tencent/teamai-cli</text>
-<text x="573" y="1079" fill="#24292f" font-size="15" text-anchor="middle">6.0k</text>
-<text x="756" y="1079" fill="#24292f" font-size="15" text-anchor="middle">8</text>
-<text x="24" y="1108" fill="#57606a" font-size="11">Updated 2026-12-06 · via GitHub Actions · @TINGyu123644</text>
+<text x="48" y="1079" fill="#0969da" font-size="15" font-weight="500">MervinPraison/PraisonAI</text>
+<text x="573" y="1079" fill="#24292f" font-size="15" text-anchor="middle">9.9k</text>
+<text x="756" y="1079" fill="#24292f" font-size="15" text-anchor="middle">1</text>
+<rect x="24" y="1096" width="832" height="46" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="48" y="1125" fill="#0969da" font-size="15" font-weight="500">Tencent/teamai-cli</text>
+<text x="573" y="1125" fill="#24292f" font-size="15" text-anchor="middle">6.0k</text>
+<text x="756" y="1125" fill="#24292f" font-size="15" text-anchor="middle">8</text>
+<text x="24" y="1154" fill="#57606a" font-size="11">Updated 2026-12-06 · via GitHub Actions · @TINGyu123644</text>
 </svg>
