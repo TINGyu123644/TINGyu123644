@@ -9,7 +9,7 @@
 ### 在高星 AI / Agent 开源项目里，把 bug 修到上游
 
 ![Merged PRs](https://img.shields.io/badge/Merged_PRs-40-2ea44f?style=for-the-badge)
-![Stars Reached](https://img.shields.io/badge/Upstream_Stars_Reached-1477.7k-181717?style=for-the-badge)
+![Stars Reached](https://img.shields.io/badge/Upstream_Stars_Reached-1477.9k-181717?style=for-the-badge)
 ![Lines](https://img.shields.io/badge/Net_CHURN-+10828__-7316-008080?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
@@ -59,7 +59,7 @@
 | 22 | [**volcengine/OpenViking**](https://github.com/volcengine/OpenViking) | [#6387](https://github.com/volcengine/OpenViking/pull/6387) — fix(compile): keep the compile workspace root absolute (#... | ![43.3k](https://img.shields.io/badge/⭐-43.3k-181717) | ![+39](https://img.shields.io/badge/+39-brightgreen) / ![-2](https://img.shields.io/badge/-2-lightgrey) | 2 | 🐛 真实 Bug |
 | 23 | [**apache/dubbo**](https://github.com/apache/dubbo) | [#16596](https://github.com/apache/dubbo/pull/16596) — docs: fix duplicated word in Javadoc comments | ![41.6k](https://img.shields.io/badge/⭐-41.6k-181717) | ![+5](https://img.shields.io/badge/+5-brightgreen) / ![-5](https://img.shields.io/badge/-5-lightgrey) | 2 | 📌 merged |
 | 24 | [**gofiber/fiber**](https://github.com/gofiber/fiber) | [#4903](https://github.com/gofiber/fiber/pull/4903) — 📒 docs: remove dead CSRF recipe link | ![40.4k](https://img.shields.io/badge/⭐-40.4k-181717) | ![+0](https://img.shields.io/badge/+0-brightgreen) / ![-1](https://img.shields.io/badge/-1-lightgrey) | 1 | 📌 merged |
-| 25 | [**agentscope-ai/agentscope**](https://github.com/agentscope-ai/agentscope) | [#4181](https://github.com/agentscope-ai/agentscope/pull/4181) — fix(security): enforce stdio MCP allowlist on from-librar... | ![37.2k](https://img.shields.io/badge/⭐-37.2k-181717) | ![+85](https://img.shields.io/badge/+85-brightgreen) / ![-23](https://img.shields.io/badge/-23-lightgrey) | 3 | 📌 merged |
+| 25 | [**agentscope-ai/agentscope**](https://github.com/agentscope-ai/agentscope) | [#4181](https://github.com/agentscope-ai/agentscope/pull/4181) — fix(security): enforce stdio MCP allowlist on from-librar... | ![37.3k](https://img.shields.io/badge/⭐-37.3k-181717) | ![+85](https://img.shields.io/badge/+85-brightgreen) / ![-23](https://img.shields.io/badge/-23-lightgrey) | 3 | 📌 merged |
 | 26 | [**jackwener/OpenCLI**](https://github.com/jackwener/OpenCLI) | [#2879](https://github.com/jackwener/OpenCLI/pull/2879) — fix(browser): keep direct eval lexical scope by not wrapp... | ![31.9k](https://img.shields.io/badge/⭐-31.9k-181717) | ![+17](https://img.shields.io/badge/+17-brightgreen) / ![-7](https://img.shields.io/badge/-7-lightgrey) | 2 | 📌 merged |
 | 27 | [**FiloSottile/age**](https://github.com/FiloSottile/age) | [#770](https://github.com/FiloSottile/age/pull/770) — Refuse to write age headers with more than 1024 recipient... | ![24.8k](https://img.shields.io/badge/⭐-24.8k-181717) | ![+56](https://img.shields.io/badge/+56-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 3 | 📌 merged |
 | 28 | [**MagicMirrorOrg/MagicMirror**](https://github.com/MagicMirrorOrg/MagicMirror) | [#4353](https://github.com/MagicMirrorOrg/MagicMirror/pull/4353) — fix(socketclient): respect basePath when importing Socket... | ![24.3k](https://img.shields.io/badge/⭐-24.3k-181717) | ![+93](https://img.shields.io/badge/+93-brightgreen) / ![-2](https://img.shields.io/badge/-2-lightgrey) | 3 | 📌 merged |
