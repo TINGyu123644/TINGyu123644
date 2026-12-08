@@ -11,14 +11,14 @@
 <rect x="576" y="16" width="260" height="56" rx="6" fill="#2d333b"/>
 <text x="590" y="49" fill="#ffffff" font-size="13" font-weight="700" letter-spacing="0.5">UPSTREAM ★</text>
 <rect x="766" y="16" width="70" height="56" rx="6" fill="#bc4c00"/>
-<text x="801" y="51" fill="#ffffff" font-size="19" font-weight="800" text-anchor="middle">1478.4k</text>
+<text x="801" y="51" fill="#ffffff" font-size="19" font-weight="800" text-anchor="middle">1479.2k</text>
 <rect x="24" y="86" width="832" height="44" fill="#ffffff" stroke="#d0d7de"/>
 <text x="48" y="114" fill="#24292f" font-size="16" font-weight="700">Project</text>
 <text x="573" y="114" fill="#24292f" font-size="16" font-weight="700" text-anchor="middle">★ Stars</text>
 <text x="756" y="114" fill="#24292f" font-size="16" font-weight="700" text-anchor="middle">Merged</text>
 <rect x="24" y="130" width="832" height="46" fill="#ffffff" stroke="#d0d7de"/>
 <text x="48" y="159" fill="#0969da" font-size="15" font-weight="500">avelino/awesome-go</text>
-<text x="573" y="159" fill="#24292f" font-size="15" text-anchor="middle">198.0k</text>
+<text x="573" y="159" fill="#24292f" font-size="15" text-anchor="middle">198.2k</text>
 <text x="756" y="159" fill="#24292f" font-size="15" text-anchor="middle">1</text>
 <rect x="24" y="176" width="832" height="46" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="48" y="205" fill="#0969da" font-size="15" font-weight="500">ohmyzsh/ohmyzsh</text>
@@ -34,7 +34,7 @@
 <text x="756" y="297" fill="#24292f" font-size="15" text-anchor="middle">2</text>
 <rect x="24" y="314" width="832" height="46" fill="#ffffff" stroke="#d0d7de"/>
 <text x="48" y="343" fill="#0969da" font-size="15" font-weight="500">OpenHands/OpenHands</text>
-<text x="573" y="343" fill="#24292f" font-size="15" text-anchor="middle">95.0k</text>
+<text x="573" y="343" fill="#24292f" font-size="15" text-anchor="middle">95.1k</text>
 <text x="756" y="343" fill="#24292f" font-size="15" text-anchor="middle">1</text>
 <rect x="24" y="360" width="832" height="46" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="48" y="389" fill="#0969da" font-size="15" font-weight="500">opencv/opencv</text>
@@ -46,7 +46,7 @@
 <text x="756" y="435" fill="#24292f" font-size="15" text-anchor="middle">1</text>
 <rect x="24" y="452" width="832" height="46" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="48" y="481" fill="#0969da" font-size="15" font-weight="500">remotion-dev/remotion</text>
-<text x="573" y="481" fill="#24292f" font-size="15" text-anchor="middle">78.1k</text>
+<text x="573" y="481" fill="#24292f" font-size="15" text-anchor="middle">78.2k</text>
 <text x="756" y="481" fill="#24292f" font-size="15" text-anchor="middle">1</text>
 <rect x="24" y="498" width="832" height="46" fill="#ffffff" stroke="#d0d7de"/>
 <text x="48" y="527" fill="#0969da" font-size="15" font-weight="500">apache/echarts</text>
@@ -66,7 +66,7 @@
 <text x="756" y="665" fill="#24292f" font-size="15" text-anchor="middle">1</text>
 <rect x="24" y="682" width="832" height="46" fill="#ffffff" stroke="#d0d7de"/>
 <text x="48" y="711" fill="#0969da" font-size="15" font-weight="500">gofiber/fiber</text>
-<text x="573" y="711" fill="#24292f" font-size="15" text-anchor="middle">40.4k</text>
+<text x="573" y="711" fill="#24292f" font-size="15" text-anchor="middle">40.5k</text>
 <text x="756" y="711" fill="#24292f" font-size="15" text-anchor="middle">1</text>
 <rect x="24" y="728" width="832" height="46" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="48" y="757" fill="#0969da" font-size="15" font-weight="500">agentscope-ai/agentscope</text>
@@ -74,7 +74,7 @@
 <text x="756" y="757" fill="#24292f" font-size="15" text-anchor="middle">1</text>
 <rect x="24" y="774" width="832" height="46" fill="#ffffff" stroke="#d0d7de"/>
 <text x="48" y="803" fill="#0969da" font-size="15" font-weight="500">jackwener/OpenCLI</text>
-<text x="573" y="803" fill="#24292f" font-size="15" text-anchor="middle">31.9k</text>
+<text x="573" y="803" fill="#24292f" font-size="15" text-anchor="middle">32.2k</text>
 <text x="756" y="803" fill="#24292f" font-size="15" text-anchor="middle">1</text>
 <rect x="24" y="820" width="832" height="46" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="48" y="849" fill="#0969da" font-size="15" font-weight="500">FiloSottile/age</text>
@@ -86,7 +86,7 @@
 <text x="756" y="895" fill="#24292f" font-size="15" text-anchor="middle">1</text>
 <rect x="24" y="912" width="832" height="46" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="48" y="941" fill="#0969da" font-size="15" font-weight="500">Renhuai123/ziwei-doushu</text>
-<text x="573" y="941" fill="#24292f" font-size="15" text-anchor="middle">20.9k</text>
+<text x="573" y="941" fill="#24292f" font-size="15" text-anchor="middle">21.0k</text>
 <text x="756" y="941" fill="#24292f" font-size="15" text-anchor="middle">1</text>
 <rect x="24" y="958" width="832" height="46" fill="#ffffff" stroke="#d0d7de"/>
 <text x="48" y="987" fill="#0969da" font-size="15" font-weight="500">e2b-dev/E2B</text>
@@ -104,5 +104,5 @@
 <text x="48" y="1125" fill="#0969da" font-size="15" font-weight="500">Tencent/teamai-cli</text>
 <text x="573" y="1125" fill="#24292f" font-size="15" text-anchor="middle">6.0k</text>
 <text x="756" y="1125" fill="#24292f" font-size="15" text-anchor="middle">8</text>
-<text x="24" y="1154" fill="#57606a" font-size="11">Updated 2026-12-07 · via GitHub Actions · @TINGyu123644</text>
+<text x="24" y="1154" fill="#57606a" font-size="11">Updated 2026-12-08 · via GitHub Actions · @TINGyu123644</text>
 </svg>
