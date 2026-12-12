@@ -10,6 +10,7 @@ and regenerates the merged-prs.svg contribution wall.
 import os
 import re
 import json
+import time
 import urllib.request
 import urllib.parse
 import sys
@@ -18,7 +19,15 @@ from datetime import datetime, timezone
 TOKEN = os.environ["GITHUB_TOKEN"]
 USER = "TINGyu123644"
 
-EXCLUDE = {("mulianyun", "library_management_new", 5)}
+EXCLUDE_PRS = {
+    ("mulianyun", "library_management_new", 5),   # 课程项目
+    ("asinmatingng", "loop-orchestrator", 3),      # 个人仓自合并
+}
+# 个人项目仓整仓排除（作者与合并者均为本人，不属于上游开源贡献）
+EXCLUDE_REPOS = {
+    ("TINGyu123644", "ai-native-crm"),
+    ("TINGyu123644", "wish-skill"),
+}
 
 PR_META = {
     "langflow-ai/langflow#15411": {
@@ -113,13 +122,20 @@ PR_META = {
 }
 
 
-def api_get(url):
-    req = urllib.request.Request(url)
-    req.add_header("Authorization", f"Bearer {TOKEN}")
-    req.add_header("Accept", "application/vnd.github+json")
-    req.add_header("User-Agent", "tingyu-profile-bot")
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read())
+def api_get(url, retries=3):
+    last = None
+    for i in range(retries):
+        try:
+            req = urllib.request.Request(url)
+            req.add_header("Authorization", f"Bearer {TOKEN}")
+            req.add_header("Accept", "application/vnd.github+json")
+            req.add_header("User-Agent", "tingyu-profile-bot")
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.loads(r.read())
+        except Exception as e:
+            last = e
+            time.sleep(2 * (i + 1))
+    raise last
 
 
 def fmt_stars(n):
@@ -188,21 +204,29 @@ def build_svg(prs, total_prs, total_stars_str, total_add, total_del):
 
 def main():
     q = f"author:{USER} is:pr is:merged"
-    url = f"https://api.github.com/search/issues?{urllib.parse.urlencode({'q': q, 'per_page': 50})}"
-    data = api_get(url)
 
     prs = []
-    for item in data.get("items", []):
-        m = re.match(r"https://github\.com/([^/]+)/([^/]+)/(?:pull|issues)/(\d+)", item["html_url"])
-        if not m:
-            continue
-        owner, repo, num = m.group(1), m.group(2), int(m.group(3))
-        if (owner, repo, num) in EXCLUDE:
-            continue
-        prs.append({
-            "owner": owner, "repo": repo, "number": num,
-            "title": item["title"], "url": item["html_url"],
-        })
+    page = 1
+    while True:
+        url = f"https://api.github.com/search/issues?{urllib.parse.urlencode({'q': q, 'per_page': 100, 'page': page})}"
+        data = api_get(url)
+        items = data.get("items", [])
+        if not items:
+            break
+        for item in items:
+            m = re.match(r"https://github\.com/([^/]+)/([^/]+)/(?:pull|issues)/(\d+)", item["html_url"])
+            if not m:
+                continue
+            owner, repo, num = m.group(1), m.group(2), int(m.group(3))
+            if (owner, repo, num) in EXCLUDE_PRS or (owner, repo) in EXCLUDE_REPOS:
+                continue
+            prs.append({
+                "owner": owner, "repo": repo, "number": num,
+                "title": item["title"], "url": item["html_url"],
+            })
+        if len(items) < 100:
+            break
+        page += 1
 
     for pr in prs:
         rd = api_get(f"https://api.github.com/repos/{pr['owner']}/{pr['repo']}")
