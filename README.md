@@ -37,17 +37,17 @@
 |---|---|---|---|---|---|---|
 | 1 | [**avelino/awesome-go**](https://github.com/avelino/awesome-go) | [#6904](https://github.com/avelino/awesome-go/pull/6904) — Remove 4 dead enetx links (organization no longer exists) | ![199.2k](https://img.shields.io/badge/⭐-199.2k-181717) | ![+0](https://img.shields.io/badge/+0-brightgreen) / ![-4](https://img.shields.io/badge/-4-lightgrey) | 1 | 📌 merged |
 | 2 | [**ohmyzsh/ohmyzsh**](https://github.com/ohmyzsh/ohmyzsh) | [#14257](https://github.com/ohmyzsh/ohmyzsh/pull/14257) — docs(dotenv): fix dead 1Password Environments doc link | ![191.2k](https://img.shields.io/badge/⭐-191.2k-181717) | ![+1](https://img.shields.io/badge/+1-brightgreen) / ![-1](https://img.shields.io/badge/-1-lightgrey) | 1 | 📌 merged |
-| 3 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#42997](https://github.com/langgenius/dify/pull/42997) — fix(api): preserve zero JSON-RPC request id in MCP error ... | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+16](https://img.shields.io/badge/+16-brightgreen) / ![-1](https://img.shields.io/badge/-1-lightgrey) | 2 | 🐛 真实 Bug |
-| 4 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#46041](https://github.com/langgenius/dify/pull/46041) — test(api): add unit tests for libs.collection_utils | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+91](https://img.shields.io/badge/+91-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 1 | 📌 merged |
-| 5 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#46026](https://github.com/langgenius/dify/pull/46026) — test(api): pin PluginCredentialType API contract values | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+89](https://img.shields.io/badge/+89-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 1 | 📌 merged |
-| 6 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#45997](https://github.com/langgenius/dify/pull/45997) — test(api): add Pyrefly-clean unit tests for index entities | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+138](https://img.shields.io/badge/+138-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 1 | 📌 merged |
-| 7 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#45996](https://github.com/langgenius/dify/pull/45996) — test(api): add Pyrefly-clean unit tests for DocumentContext | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+90](https://img.shields.io/badge/+90-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 1 | 📌 merged |
-| 8 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#45262](https://github.com/langgenius/dify/pull/45262) — test(api): add unit tests for metadata filtering entities | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+105](https://img.shields.io/badge/+105-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 2 | 🧪 测试基建 |
-| 9 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#45261](https://github.com/langgenius/dify/pull/45261) — test(api): add unit tests for rag document models | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+226](https://img.shields.io/badge/+226-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 2 | 🧪 测试基建 |
-| 10 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#45256](https://github.com/langgenius/dify/pull/45256) — test(api): add unit tests for rag text splitter | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+115](https://img.shields.io/badge/+115-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 1 | 🧪 测试基建 |
-| 11 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#45255](https://github.com/langgenius/dify/pull/45255) — test(api): add unit tests for uuid_utils.is_valid_uuid | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+32](https://img.shields.io/badge/+32-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 1 | 🧪 测试基建 |
-| 12 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#45254](https://github.com/langgenius/dify/pull/45254) — test(api): add unit tests for remove_leading_symbols | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+59](https://img.shields.io/badge/+59-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 1 | 🧪 测试基建 |
-| 13 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#45225](https://github.com/langgenius/dify/pull/45225) — fix(libs): reject non-dict output in parse_and_check_json... | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+19](https://img.shields.io/badge/+19-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 2 | 🐛 真实 Bug |
+| 3 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#46041](https://github.com/langgenius/dify/pull/46041) — test(api): add unit tests for libs.collection_utils | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+91](https://img.shields.io/badge/+91-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 1 | 📌 merged |
+| 4 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#46026](https://github.com/langgenius/dify/pull/46026) — test(api): pin PluginCredentialType API contract values | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+89](https://img.shields.io/badge/+89-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 1 | 📌 merged |
+| 5 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#45997](https://github.com/langgenius/dify/pull/45997) — test(api): add Pyrefly-clean unit tests for index entities | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+138](https://img.shields.io/badge/+138-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 1 | 📌 merged |
+| 6 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#45996](https://github.com/langgenius/dify/pull/45996) — test(api): add Pyrefly-clean unit tests for DocumentContext | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+90](https://img.shields.io/badge/+90-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 1 | 📌 merged |
+| 7 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#45262](https://github.com/langgenius/dify/pull/45262) — test(api): add unit tests for metadata filtering entities | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+105](https://img.shields.io/badge/+105-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 2 | 🧪 测试基建 |
+| 8 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#45261](https://github.com/langgenius/dify/pull/45261) — test(api): add unit tests for rag document models | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+226](https://img.shields.io/badge/+226-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 2 | 🧪 测试基建 |
+| 9 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#45256](https://github.com/langgenius/dify/pull/45256) — test(api): add unit tests for rag text splitter | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+115](https://img.shields.io/badge/+115-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 1 | 🧪 测试基建 |
+| 10 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#45255](https://github.com/langgenius/dify/pull/45255) — test(api): add unit tests for uuid_utils.is_valid_uuid | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+32](https://img.shields.io/badge/+32-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 1 | 🧪 测试基建 |
+| 11 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#45254](https://github.com/langgenius/dify/pull/45254) — test(api): add unit tests for remove_leading_symbols | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+59](https://img.shields.io/badge/+59-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 1 | 🧪 测试基建 |
+| 12 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#45225](https://github.com/langgenius/dify/pull/45225) — fix(libs): reject non-dict output in parse_and_check_json... | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+19](https://img.shields.io/badge/+19-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 2 | 🐛 真实 Bug |
+| 13 | [**langgenius/dify**](https://github.com/langgenius/dify) | [#42997](https://github.com/langgenius/dify/pull/42997) — fix(api): preserve zero JSON-RPC request id in MCP error ... | ![162.9k](https://img.shields.io/badge/⭐-162.9k-181717) | ![+16](https://img.shields.io/badge/+16-brightgreen) / ![-1](https://img.shields.io/badge/-1-lightgrey) | 2 | 🐛 真实 Bug |
 | 14 | [**langflow-ai/langflow**](https://github.com/langflow-ai/langflow) | [#15450](https://github.com/langflow-ai/langflow/pull/15450) — docs: document LANGFLOW_WORKFLOW_EXECUTION_TIMEOUT | ![157.2k](https://img.shields.io/badge/⭐-157.2k-181717) | ![+1](https://img.shields.io/badge/+1-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 1 | 📌 merged |
 | 15 | [**langflow-ai/langflow**](https://github.com/langflow-ai/langflow) | [#15411](https://github.com/langflow-ai/langflow/pull/15411) — fix(schema): sanitize underscore-prefixed field names in ... | ![157.2k](https://img.shields.io/badge/⭐-157.2k-181717) | ![+264](https://img.shields.io/badge/+264-brightgreen) / ![-11](https://img.shields.io/badge/-11-lightgrey) | 4 | 🏆 核心功能修复 |
 | 16 | [**OpenHands/OpenHands**](https://github.com/OpenHands/OpenHands) | [#18922](https://github.com/OpenHands/OpenHands/pull/18922) — docs(helm): fix stale session-api-key.txt path in NOTES (... | ![95.4k](https://img.shields.io/badge/⭐-95.4k-181717) | ![+1](https://img.shields.io/badge/+1-brightgreen) / ![-1](https://img.shields.io/badge/-1-lightgrey) | 1 | 📌 merged |
@@ -104,15 +104,6 @@
 #### 📌 [#14257](https://github.com/ohmyzsh/ohmyzsh/pull/14257) · [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) — docs(dotenv): fix dead 1Password Environments doc 
 **合并者 maintainer · 2026-11-24 · +1 / −1 · 1 files**
 
-
----
-
-#### 🐛 [#42997](https://github.com/langgenius/dify/pull/42997) · [langgenius/dify](https://github.com/langgenius/dify) — fix(api): preserve zero JSON-RPC request id in MCP
-**合并者 @asukaminato0721 · 2026-11-09 · +16 / −1 · 2 files**
-
-- JSON-RPC 2.0 规定 `id: 0` 是合法请求 id，但 `create_mcp_error_response` 用 `request_id or 1` 会把 0 变成 1，客户端永远匹配不上错误响应。
-- 修复：改为 `request_id if request_id is not None else 1`，保留合法的 0 值。
-- 新增零 id 回归测试。
 
 ---
 
@@ -191,6 +182,15 @@
 - `parse_and_check_json_markdown` 在模型返回非 dict 结构时，下游代码直接当 dict 取 key 会 `AttributeError`。
 - 修复：解析后显式校验 `isinstance(result, dict)`，不满足直接抛异常，避免脏数据流入工具链。
 - 新增对应回归测试用例。
+
+---
+
+#### 🐛 [#42997](https://github.com/langgenius/dify/pull/42997) · [langgenius/dify](https://github.com/langgenius/dify) — fix(api): preserve zero JSON-RPC request id in MCP
+**合并者 @asukaminato0721 · 2026-11-09 · +16 / −1 · 2 files**
+
+- JSON-RPC 2.0 规定 `id: 0` 是合法请求 id，但 `create_mcp_error_response` 用 `request_id or 1` 会把 0 变成 1，客户端永远匹配不上错误响应。
+- 修复：改为 `request_id if request_id is not None else 1`，保留合法的 0 值。
+- 新增零 id 回归测试。
 
 ---
 
