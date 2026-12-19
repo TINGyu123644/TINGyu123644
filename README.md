@@ -9,7 +9,7 @@
 ### 在高星 AI / Agent 开源项目里，把 bug 修到上游
 
 ![Merged PRs](https://img.shields.io/badge/Merged_PRs-60-2ea44f?style=for-the-badge)
-![Stars Reached](https://img.shields.io/badge/Upstream_Stars_Reached-1558.7k-181717?style=for-the-badge)
+![Stars Reached](https://img.shields.io/badge/Upstream_Stars_Reached-1558.8k-181717?style=for-the-badge)
 ![Lines](https://img.shields.io/badge/Net_CHURN-+12155__-7426-008080?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
@@ -67,7 +67,7 @@
 | 30 | [**Renhuai123/ziwei-doushu**](https://github.com/Renhuai123/ziwei-doushu) | [#108](https://github.com/Renhuai123/ziwei-doushu/pull/108) — test(regression): unblock patterns-sihua-bonus on Windows... | ![21.5k](https://img.shields.io/badge/⭐-21.5k-181717) | ![+11](https://img.shields.io/badge/+11-brightgreen) / ![-20](https://img.shields.io/badge/-20-lightgrey) | 1 | 📌 merged |
 | 31 | [**saltstack/salt**](https://github.com/saltstack/salt) | [#71030](https://github.com/saltstack/salt/pull/71030) — Fix ws RequestClient close from sync callers | ![15.8k](https://img.shields.io/badge/⭐-15.8k-181717) | ![+70](https://img.shields.io/badge/+70-brightgreen) / ![-1](https://img.shields.io/badge/-1-lightgrey) | 3 | 📌 merged |
 | 32 | [**e2b-dev/E2B**](https://github.com/e2b-dev/E2B) | [#2031](https://github.com/e2b-dev/E2B/pull/2031) — fix(sdk): use camelCase keys installCmd/runCmd for GitHub... | ![15.3k](https://img.shields.io/badge/⭐-15.3k-181717) | ![+60](https://img.shields.io/badge/+60-brightgreen) / ![-2](https://img.shields.io/badge/-2-lightgrey) | 3 | 📌 merged |
-| 33 | [**elie222/rakazo**](https://github.com/elie222/rakazo) | [#7879](https://github.com/elie222/rakazo/pull/7879) — fix(pages): delegate plain anchor clicks in sandboxed pag... | ![12.1k](https://img.shields.io/badge/⭐-12.1k-181717) | ![+2](https://img.shields.io/badge/+2-brightgreen) / ![-2](https://img.shields.io/badge/-2-lightgrey) | 2 | 📌 merged |
+| 33 | [**elie222/rakazo**](https://github.com/elie222/rakazo) | [#7879](https://github.com/elie222/rakazo/pull/7879) — fix(pages): delegate plain anchor clicks in sandboxed pag... | ![12.2k](https://img.shields.io/badge/⭐-12.2k-181717) | ![+2](https://img.shields.io/badge/+2-brightgreen) / ![-2](https://img.shields.io/badge/-2-lightgrey) | 2 | 📌 merged |
 | 34 | [**MervinPraison/PraisonAI**](https://github.com/MervinPraison/PraisonAI) | [#6942](https://github.com/MervinPraison/PraisonAI/pull/6942) — fix(bot): deliver scheduled job results with documented t... | ![10.6k](https://img.shields.io/badge/⭐-10.6k-181717) | ![+504](https://img.shields.io/badge/+504-brightgreen) / ![-18](https://img.shields.io/badge/-18-lightgrey) | 6 | 📌 merged |
 | 35 | [**awslabs/aidlc-workflows**](https://github.com/awslabs/aidlc-workflows) | [#4285](https://github.com/awslabs/aidlc-workflows/pull/4285) — fix(copilot): normalize extended-length project paths bef... | ![6.6k](https://img.shields.io/badge/⭐-6.6k-181717) | ![+63](https://img.shields.io/badge/+63-brightgreen) / ![-2](https://img.shields.io/badge/-2-lightgrey) | 2 | 📌 merged |
 | 36 | [**Tencent/teamai-cli**](https://github.com/Tencent/teamai-cli) | [#2482](https://github.com/Tencent/teamai-cli/pull/2482) — test(import): match the write-failure message on Windows too | ![6.1k](https://img.shields.io/badge/⭐-6.1k-181717) | ![+5](https://img.shields.io/badge/+5-brightgreen) / ![-1](https://img.shields.io/badge/-1-lightgrey) | 2 | 📌 merged |
