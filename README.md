@@ -9,7 +9,7 @@
 ### 在高星 AI / Agent 开源项目里，把 bug 修到上游
 
 ![Merged PRs](https://img.shields.io/badge/Merged_PRs-62-2ea44f?style=for-the-badge)
-![Stars Reached](https://img.shields.io/badge/Upstream_Stars_Reached-1573.7k-181717?style=for-the-badge)
+![Stars Reached](https://img.shields.io/badge/Upstream_Stars_Reached-1573.9k-181717?style=for-the-badge)
 ![Lines](https://img.shields.io/badge/Net_CHURN-+13185__-7815-008080?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
@@ -51,7 +51,7 @@
 | 14 | [**langflow-ai/langflow**](https://github.com/langflow-ai/langflow) | [#15450](https://github.com/langflow-ai/langflow/pull/15450) — docs: document LANGFLOW_WORKFLOW_EXECUTION_TIMEOUT | ![157.6k](https://img.shields.io/badge/⭐-157.6k-181717) | ![+1](https://img.shields.io/badge/+1-brightgreen) / ![-0](https://img.shields.io/badge/-0-lightgrey) | 1 | 📌 merged |
 | 15 | [**langflow-ai/langflow**](https://github.com/langflow-ai/langflow) | [#15411](https://github.com/langflow-ai/langflow/pull/15411) — fix(schema): sanitize underscore-prefixed field names in ... | ![157.6k](https://img.shields.io/badge/⭐-157.6k-181717) | ![+264](https://img.shields.io/badge/+264-brightgreen) / ![-11](https://img.shields.io/badge/-11-lightgrey) | 4 | 🏆 核心功能修复 |
 | 16 | [**OpenHands/OpenHands**](https://github.com/OpenHands/OpenHands) | [#18922](https://github.com/OpenHands/OpenHands/pull/18922) — docs(helm): fix stale session-api-key.txt path in NOTES (... | ![96.8k](https://img.shields.io/badge/⭐-96.8k-181717) | ![+1](https://img.shields.io/badge/+1-brightgreen) / ![-1](https://img.shields.io/badge/-1-lightgrey) | 1 | 📌 merged |
-| 17 | [**opencv/opencv**](https://github.com/opencv/opencv) | [#30956](https://github.com/opencv/opencv/pull/30956) — docs(py_setup): remove dead Enthought downloads link | ![92.4k](https://img.shields.io/badge/⭐-92.4k-181717) | ![+1](https://img.shields.io/badge/+1-brightgreen) / ![-1](https://img.shields.io/badge/-1-lightgrey) | 1 | 📌 merged |
+| 17 | [**opencv/opencv**](https://github.com/opencv/opencv) | [#30956](https://github.com/opencv/opencv/pull/30956) — docs(py_setup): remove dead Enthought downloads link | ![92.5k](https://img.shields.io/badge/⭐-92.5k-181717) | ![+1](https://img.shields.io/badge/+1-brightgreen) / ![-1](https://img.shields.io/badge/-1-lightgrey) | 1 | 📌 merged |
 | 18 | [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | [#6361](https://github.com/bytedance/deer-flow/pull/6361) — fix(tests): skip MAX_PATH-exceeding blocking-io anchors o... | ![88.6k](https://img.shields.io/badge/⭐-88.6k-181717) | ![+31](https://img.shields.io/badge/+31-brightgreen) / ![-3](https://img.shields.io/badge/-3-lightgrey) | 3 | 🪟 跨平台兼容 |
 | 19 | [**remotion-dev/remotion**](https://github.com/remotion-dev/remotion) | [#13755](https://github.com/remotion-dev/remotion/pull/13755) — `@remotion/animation-utils`: Fix `interpolateStyles()` re... | ![82.9k](https://img.shields.io/badge/⭐-82.9k-181717) | ![+3](https://img.shields.io/badge/+3-brightgreen) / ![-3](https://img.shields.io/badge/-3-lightgrey) | 1 | 📌 merged |
 | 20 | [**apache/echarts**](https://github.com/apache/echarts) | [#21853](https://github.com/apache/echarts/pull/21853) — 🐛 fix: correct misspellings in source code comments | ![68.2k](https://img.shields.io/badge/⭐-68.2k-181717) | ![+9](https://img.shields.io/badge/+9-brightgreen) / ![-9](https://img.shields.io/badge/-9-lightgrey) | 8 | 📌 merged |
